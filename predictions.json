@@ -1,0 +1,37 @@
+[
+    {
+        "file_name": "image1.jpg",
+        "width": 800,
+        "height": 536,
+        "id": 1,
+        "annotations": []
+    },
+    {
+        "file_name": "image2.jpeg",
+        "width": 800,
+        "height": 600,
+        "id": 2,
+        "annotations": []
+    },
+    {
+        "file_name": "image3.jpg",
+        "width": 800,
+        "height": 600,
+        "id": 3,
+        "annotations": []
+    },
+    {
+        "file_name": "image4.jpg",
+        "width": 800,
+        "height": 450,
+        "id": 4,
+        "annotations": []
+    },
+    {
+        "file_name": "image5.jpg",
+        "width": 800,
+        "height": 600,
+        "id": 5,
+        "annotations": []
+    }
+]
